@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "d641fc167eef1ec1e283e54bed35652a35b57009288c6d9e7926a69a7847060b"
+            "sha256": "1c2bd6aee035d91e036a051ff07d00e0d1f95025a72c7ba8e745b6708b9f4571"
         },
         "pipfile-spec": 6,
         "requires": {
@@ -4469,12 +4469,12 @@
         },
         "wtforms": {
             "hashes": [
-                "sha256:72b90d5d921bd3119252069cf0301e9c13915f9e52792652bc91c5dda4b79e56",
-                "sha256:7b00c73f8670f35d4edb0293dcd81b980528bee72fd662b182aaba27ae570b93"
+                "sha256:2fac992f39102d6268b06e05cdbdf37a7e9b9a4e103916d2dff1d09a080b531d",
+                "sha256:49bb51d10b7832d497e758736da4d56f7d129a015db24756f36f28992f175404"
             ],
             "index": "pypi",
-            "markers": "python_version >= '3.10'",
-            "version": "==3.2.2"
+            "markers": "python_version >= '3.11'",
+            "version": "==3.3.2"
         },
         "xmltodict": {
             "hashes": [
